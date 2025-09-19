@@ -14,7 +14,7 @@
     gitls
     gitxray
     gokart
-    legitify
+    # legitify (pkg broken)
     osv-detector
     packj
     # pip-audit (don't build)

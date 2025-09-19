@@ -2,7 +2,7 @@
 {pkgs, ...}: {
   environment.systemPackages = with pkgs; [
     checksec
-    chkrootkit
+    # chkrootkit (removed as unmaintained)
     linux-exploit-suggester
     lynis
     safety-cli
